@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function demo(){
+            return new Promise((reslove,reject)=>{
+                let number=7;
+
+                if(number%2==0){
+                    reslove("the number is divisible");
+                }
+                else{
+                    reject("the number is not divisible");
+                }
+            })
+        }
+
+        async function response(){
+            try{
+                let data=await demo();
+                console.log(data);
+            }
+            catch(e){
+                console.log(e);
+            }
+        }
+         response();
+         
+         
+
+        
+    </script>
+</body>
+</html>

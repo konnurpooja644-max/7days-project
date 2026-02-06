@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Random</title>
+</head>
+<body>
+    <input type="text" name="" id="uservalueid">
+    <button onclick="status()">check</button>
+    <h1 id="statusid">status:</h1>
+
+    <script>
+        let uservalue=document.getElementById("uservalueid");
+        console.log(uservalue);
+        let statusmessage=document.getElementById("statusid")
+        let Randomnumber=Math.ceil(Math.random()*10)
+
+         function status(){
+
+            let userenteredvalue=uservalue.value;
+            let convertint=parseInt(userenteredvalue)
+
+            if(convertint===Randomnumber){
+                statusmessage.textContent="status:I miss you";
+            }
+            else if(convertint>Randomnumber){
+                statusmessage.textContent="status:your value is greater";
+            }
+            
+             else if(convertint<Randomnumber){
+                statusmessage.textContent="status:yout value is lesser";
+            }
+            else{
+                alert("enter any value")
+            }
+         }
+    </script>
+</body>
+</html>

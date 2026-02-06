@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .image-container{
+            display: flex;
+            flex-direction: column;
+        }
+        .main-perent{
+            background-color: black;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .bulb-style{
+            height:300px;
+            width:400px;
+        }
+        
+        
+    </style>
+    
+</head>
+<body>
+    <div class="main-perent">
+
+        <div class="image-container">
+        <img class="bulb-style" id="bulbid"  src="https://cdn.pixabay.com/photo/2020/02/29/04/06/bulb-4889069_640.jpg " alt="Bulb image">
+        <img class="bulb-style" id="catid" src=" https://i.pinimg.com/736x/ec/bc/49/ecbc49a1bc39c351299289978dd33e20.jpg"  alt="Cat image">
+        </div>
+        <div>
+            <button onclick="bulbon()" style="background-color: red; color: white; padding: 10px; border-radius: 30%;">Bulb ON</button>
+             <button onclick="bulbof()"style="background-color: green; color: white; padding: 10px; border-radius: 30%;">Bulb OF</button>
+
+        </div>
+    </div>
+    <script>
+        let bulbimage=document.getElementById("bulbid");
+        console.log(bulbimage);
+        let catimage=document.getElementById("catid");
+        console.log(catimage);
+
+        function bulbon(){
+            //console.log("bulbon");
+            bulbimage.src="https://cdn.pixabay.com/photo/2020/02/29/04/06/bulb-4889069_640.jpg ";
+            catimage.src="https://i.pinimg.com/736x/ec/bc/49/ecbc49a1bc39c351299289978dd33e20.jpg";
+        }
+
+        function bulbof(){
+           console.log("bulbof");
+            bulbimage.src=" https://st.depositphotos.com/59445726/52517/i/450/depositphotos_525173550-stock-photo-light-bulb-hanging-black-background.jpg";
+            catimage.src="https://thumbs.dreamstime.com/b/hypnotic-cat-eyes-black-background-closeup-90167774.jpg";
+        }
+    </script>
+</body>
+</html>
